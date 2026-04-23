@@ -1,0 +1,4 @@
+@ECHO OFF
+ECHO Usuari:    %USERNAME%
+ECHO Ordinador: %COMPUTERNAME%
+PAUSE

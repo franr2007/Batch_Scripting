@@ -1,0 +1,11 @@
+@ECHO OFF
+SETLOCAL ENABLEDELAYEDEXPANSION
+
+SET CONTADOR=0
+
+FOR %%I IN (Mercury Venus Earth Mars Jupiter Saturn Uranus Neptune)DO (
+    SET /A CONTADOR+=1
+    ECHO !CONTADOR!.%%I
+)
+
+PAUSE
