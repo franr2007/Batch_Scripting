@@ -1,0 +1,19 @@
+@ECHO OFF
+
+SET /P NUM=PON UN NUMERO: 
+
+IF %NUM% GTR 0 (
+    ECHO EL NUMERO ES MAYOR QUE 0
+)
+ELSE (
+    IF %NUM% LSS 0 (
+        ECHO EL NUMERO ES MENOR QUE 0
+    )
+    ELSE (
+        ECHO EL NUMERO ES 0
+    )
+)
+
+ECHO EL NUMERO ES 0
+
+PAUSE
